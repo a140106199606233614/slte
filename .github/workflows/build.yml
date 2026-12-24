@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       appName:
-        description: 应用名称（桌面显示名）
+        description: 2VPP
         required: true
         default: SLTE
       applicationId:
-        description: 包名
+        description: com.2vpp.app
         required: true
         default: com.slte.app
       versionName:
@@ -20,10 +20,10 @@ on:
         required: false
         default: ''
       apiBaseUrl:
-        description: 面板 API 地址
+        description: https://2vpp.xyz
         required: true
       apiType:
-        description: 面板版本
+        description: xboard
         type: choice
         options:
           - xiaov2b
@@ -38,7 +38,7 @@ on:
         required: false
         default: ''
       websiteUrl:
-        description: 官网地址（https；远程优先，失效回退）
+        description: https://2vpp.xyz
         required: false
         default: ''
       crispWebsiteId:
