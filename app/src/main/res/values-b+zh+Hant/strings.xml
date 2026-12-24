@@ -3,7 +3,7 @@
     <string name="app_name">SLTE</string>
 
     <!-- Login -->
-    <string name="login_welcome">歡迎登入</string>
+    <string name="login_welcome">欢迎使用2VPP加速器</string>
     <string name="login_account_hint">輸入信箱</string>
     <string name="login_password_hint">輸入密碼</string>
     <string name="login_toggle_password">顯示/隱藏密碼</string>
