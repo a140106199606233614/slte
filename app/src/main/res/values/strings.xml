@@ -176,6 +176,7 @@
     <string name="profile_email_label">邮箱</string>
 
     <!-- About / Log Export -->
+    <string name="about_title">关于</string>
     <string name="about_app_desc">小黄鸭加速器</string>
     <string name="about_app_version">应用版本</string>
     <string name="about_kernel_version">内核版本</string>
