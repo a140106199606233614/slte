@@ -287,7 +287,7 @@
     <string name="format_countdown_s">%ds</string>
 
     <!-- Period labels -->
-    <string name="period_month">月付</string>
+    <string name="period_month">周会员</string>
     <string name="period_quarter">季付</string>
     <string name="period_half_year">半年</string>
     <string name="period_year">年付</string>
