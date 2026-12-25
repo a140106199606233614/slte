@@ -3,7 +3,7 @@
     <string name="app_name">SLTE</string>
 
     <!-- Login -->
-    <string name="login_welcome">欢迎使用2VPP加速器</string>
+    <string name="login_welcome">欢迎使用小黄鸭加速器</string>
     <string name="login_account_hint">输入邮箱</string>
     <string name="login_password_hint">请输入密码</string>
     <string name="login_toggle_password">显示/隐藏密码</string>
@@ -58,18 +58,18 @@
     <string name="plan_percent">%d%%</string>
     <string name="plan_separator">·</string>
     <string name="plan_empty">暂无套餐</string>
-    <string name="plan_renew_button">续费</string>
+    <string name="plan_renew_button">续费/购买会员</string>
     <string name="plan_buy_button">购买</string>
-    <string name="dashboard_subscribe_buy">购买订阅</string>
+    <string name="dashboard_subscribe_buy">购买会员</string>
 
     <!-- Quick actions -->
-    <string name="action_server">服务器</string>
-    <string name="action_proxy_mode">代理模式</string>
+    <string name="action_server">节点列表</string>
+    <string name="action_proxy_mode">连接模式</string>
 
     <!-- Status -->
-    <string name="status_disconnected">未连接</string>
+    <string name="status_disconnected">未连接（连接后可在节点列表选择节点）</string>
     <string name="dashboard_connect_switch">连接开关</string>
-    <string name="status_connected">已连接</string>
+    <string name="status_connected">已连接（可在节点列表更换节点）</string>
     <string name="status_connecting">连接中…</string>
 
     <!-- Common -->
@@ -93,10 +93,10 @@
     <string name="proxy_global_desc">所有流量都走到代理服务器</string>
     <string name="dashboard_current_ip">当前IP</string>
     <string name="dashboard_ip_copied">已复制 IP</string>
-    <string name="dashboard_update_subscription">更新订阅</string>
+    <string name="dashboard_update_subscription">刷新节点</string>
     <string name="dashboard_no_plan_badge">无套餐</string>
-    <string name="dashboard_no_plan_tip">请先购买套餐</string>
-    <string name="dashboard_refresh_done">订阅已更新</string>
+    <string name="dashboard_no_plan_tip">请先购买会员</string>
+    <string name="dashboard_refresh_done">节点已更新</string>
 
     <!-- Server -->
     <string name="server_title">节点选择</string>
@@ -168,21 +168,9 @@
     <string name="profile_not_logged_in">未登录</string>
     <string name="profile_orders">我的订单</string>
     <string name="profile_contact">联系我们</string>
-    <string name="profile_about">关于软件</string>
+   
 
-    <!-- About (关于软件) -->
-    <string name="about_title">关于软件</string>
-    <string name="about_app_desc">SLTE 是一款基于 mihomo 内核的轻量代理客户端</string>
-    <string name="about_app_version">应用版本</string>
-    <string name="about_kernel_version">内核版本</string>
-    <string name="about_check_update">检查更新</string>
-    <string name="about_latest">已是最新版本</string>
-    <string name="about_update_failed">检查更新失败</string>
-    <string name="about_log_export">日志导出</string>
-    <string name="about_log_exported">日志已导出</string>
-    <string name="about_log_export_failed">日志导出失败</string>
-    <string name="about_log_export_share">分享日志</string>
-    <string name="about_log_share_failed">无法分享日志</string>
+
 
     <!-- Update (检查更新) -->
     <string name="update_force_title">需更新后可用</string>
