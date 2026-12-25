@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SLTE</string>
+    <string name="app_name">小黄鸭加速器</string>
 
     <!-- Login -->
     <string name="login_welcome">欢迎使用小黄鸭加速器</string>
