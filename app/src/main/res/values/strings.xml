@@ -156,6 +156,7 @@
     <string name="invite_error_generate_limit">已达邀请码创建上限</string>
     <string name="invite_error_transfer">转账失败</string>
     <string name="invite_error_withdraw">提现失败</string>
+
     <!-- Notice -->
     <string name="notice_title">公告通知</string>
     <string name="notice_empty">暂无公告</string>
@@ -168,9 +169,24 @@
     <string name="profile_not_logged_in">未登录</string>
     <string name="profile_orders">我的订单</string>
     <string name="profile_contact">联系我们</string>
-   
+    <string name="profile_about">关于</string>
+    <string name="profile_logout">退出登录</string>
+    <string name="logout_confirm_message">确定要退出当前账号吗？</string>
+    <string name="session_expired_relogin">登录已过期，请重新登录</string>
+    <string name="profile_email_label">邮箱</string>
 
-
+    <!-- About / Log Export -->
+    <string name="about_app_desc">小黄鸭加速器</string>
+    <string name="about_app_version">应用版本</string>
+    <string name="about_kernel_version">内核版本</string>
+    <string name="about_check_update">检查更新</string>
+    <string name="about_log_export">导出日志</string>
+    <string name="about_log_export_share">分享日志</string>
+    <string name="about_log_exported">日志已导出</string>
+    <string name="about_log_export_failed">日志导出失败</string>
+    <string name="about_log_share_failed">日志分享失败</string>
+    <string name="about_latest">已是最新版本</string>
+    <string name="about_update_failed">检查更新失败</string>
 
     <!-- Update (检查更新) -->
     <string name="update_force_title">需更新后可用</string>
@@ -182,10 +198,6 @@
     <string name="update_changelog_default">本次更新内容以远程配置为准</string>
     <string name="update_apk_missing">更新安装包地址缺失</string>
     <string name="update_download_failed">打开下载页失败</string>
-
-    <string name="profile_logout">退出登录</string>
-    <string name="logout_confirm_message">确定要退出当前账号吗？</string>
-    <string name="session_expired_relogin">登录已过期，请重新登录</string>
 
     <!-- Settings (其他设置) -->
     <string name="settings_title">其他设置</string>
@@ -268,7 +280,6 @@
     <string name="order_activate_now">立即开通</string>
     <string name="order_already_paid">订单已支付</string>
     <string name="purchase_activation_timeout">订单已支付，套餐开通确认超时，请稍后刷新查看</string>
-    <string name="profile_email_label">邮箱</string>
 
     <!-- Unit formats -->
     <string name="format_delay_ms">%dms</string>
@@ -308,11 +319,12 @@
     <string name="error_vpn_kernel_unavailable">连接失败，请稍后重试</string>
     <string name="error_vpn_permission_denied">需要系统 VPN 授权才能连接，请在系统弹窗中允许</string>
     <string name="api_error_unsupported_backend">不支持的后端类型: %s</string>
+
     <!-- Additional error messages -->
     <string name="error_order_failed">订单操作失败</string>
     <string name="error_server_load">加载服务器列表失败</string>
 
-    <!-- Language（语言选项标签使用各语言自身名称，不翻译，便于后续新增语言） -->
+    <!-- Language -->
     <string name="settings_language">语言</string>
     <string name="language_follow_system">跟随系统</string>
     <string name="language_simplified">简体中文</string>
